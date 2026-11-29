@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
-- [Lighting and selection](Lighting-and-Selection)
+- [Lighting and selection](Lighting-And-Selection)
 - [Updates and uninstall](Updates-and-Uninstall)
 - [Saves and troubleshooting](Saves-and-Troubleshooting)
 
