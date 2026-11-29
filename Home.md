@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/N0M4Dcode/N0M4Ds-CMS-Mod-Manager/main/ModManagerHome.png" width="100%" alt="Wiki Home">
+</p>
+
 # N0M4D's CMS Mod Manager Wiki
 
 Install into the Steam game folder, manage mods from the main menu, and play through **Steam Play**.
