@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/N0M4Dcode/N0M4Ds-CMS-Mod-Manager/main/ModManagerML.png" width="100%" alt="Manifest and Lifecycle">
+  <img src="https://raw.githubusercontent.com/N0M4Dcode/N0M4Ds-CMS-Mod-Manager/main/ModManagerMI.png" width="100%" alt="Manifest and Lifecycle">
 </p>
 
 # Manifest and lifecycle
