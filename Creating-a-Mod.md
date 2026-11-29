@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/N0M4Dcode/N0M4Ds-CMS-Mod-Manager/main/ModManagerCM.png" width="100%" alt="Creating a Mod">
+</p>
+
 # Create your first mod
 
 The manager loads external **Godot GDScript** files from the Steam game's `N0M4DMods` directory. You need the supported game and manager installed. You do not need to redistribute a Godot project or any game asset.
