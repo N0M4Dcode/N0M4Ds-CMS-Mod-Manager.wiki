@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/N0M4Dcode/N0M4Ds-CMS-Mod-Manager/main/ModManagerAPI.png" width="100%" alt="API Reference">
+</p>
+
 # API reference — version 1
 
 The `api` argument passed to `start(api)` is the `/root/N0M4D` Node. These interfaces are specific to this supported build; native game Node internals are not a stable cross-version API.
