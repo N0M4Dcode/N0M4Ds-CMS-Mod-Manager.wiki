@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/N0M4Dcode/N0M4Ds-CMS-Mod-Manager/main/ModManagerD.png" width="100%" alt="Development">
+</p>
+
 # Architecture and development
 
 ## Supported game
