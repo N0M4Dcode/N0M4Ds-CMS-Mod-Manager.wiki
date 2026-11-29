@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/N0M4Dcode/N0M4Ds-CMS-Mod-Manager/main/ModManagerLS.png" width="100%" alt="Lighting and Selection">
+</p>
+
 # Cable and rack lighting
 
 ## Edit one existing cable
